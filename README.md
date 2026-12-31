@@ -9,7 +9,7 @@
 4. **Resilience:** Claude API with a local Ollama model as fallback.
 
 ## What it is
-A knowledge sharing platform and social network. Users paste any raw search results (links, text, screenshots, AI-generated answers) they came across during their normal day to day lifestyle, and the platform synthesizes it into a cited, structured blog post published instantly to their public profile. It is a full social platform with following, reactions, comments, reposts, sharing, direct messaging, notifications, and a complete admin system. The posts are the blogs each user publish.
+A knowledge sharing platform and social network. Users paste any raw search results (links, text, captioned images, AI-generated answers) they came across during their normal day to day lifestyle, and the platform synthesizes it into a cited, structured blog post published instantly to their public profile. It is a full social platform with following, reactions, comments, reposts, sharing, direct messaging, notifications, and a complete admin system. The posts are the blogs each user publish.
 
 ## Architecture Overview
 - Frontend and backend: Next.js 16 App Router with server components, server actions, and API routes
