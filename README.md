@@ -3,7 +3,7 @@
 ## Agentic publishing workflow
 1. **Voice agent:** learns each author's style from writing samples and preferences, writes a personal system prompt,
    and rewrites it when they change.
-2. **Synthesis agent:** takes a question, raw sources and captioned images, and produces a structured, cited article in
+2. **Synthesis agent:** takes a question, raw sources and image captions, and produces a structured, cited article in
    that voice.
 3. **Publish:** titles, slugs and publishes the article to the author's profile with no manual editing step.
 4. **Resilience:** Claude API with a local Ollama model as fallback.
@@ -105,7 +105,6 @@ nodemailer with Gmail SMTP sends transactional emails for: account suspended, de
 7. Deploy
 
 ## Key Features
-List all major features in grouped sections: Knowledge Publishing, Social Features, Messaging, Admin System, Analytics
 
 ### Knowledge Publishing
 - AI-assisted synthesis from raw research into structured, cited Markdown posts
