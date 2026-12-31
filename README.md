@@ -1,11 +1,18 @@
 # Curiosity60Seconds
 
+## Agentic publishing workflow
+1. **Voice agent:** learns each author's style from writing samples and preferences, writes a personal system prompt,
+   and rewrites it when they change.
+2. **Synthesis agent:** takes a question, raw sources and captioned images, and produces a structured, cited article in
+   that voice.
+3. **Publish:** titles, slugs and publishes the article to the author's profile with no manual editing step.
+4. **Resilience:** Claude API with a local Ollama model as fallback.
+
 ## What it is
 A knowledge sharing platform and social network. Users paste any raw search results (links, text, screenshots, AI-generated answers) they came across during their normal day to day lifestyle, and the platform synthesizes it into a cited, structured blog post published instantly to their public profile. It is a full social platform with following, reactions, comments, reposts, sharing, direct messaging, notifications, and a complete admin system. The posts are the blogs each user publish.
 
 ## Architecture Overview
-Include a section that describes the full system architecture:
-- Frontend and backend: Next.js 16 App Router with server components, server actions, and API routes (describ what features (each page that) have been developed)
+- Frontend and backend: Next.js 16 App Router with server components, server actions, and API routes
 - Database: PostgreSQL via Supabase with Row Level Security on all 20+ tables
 - Authentication: Supabase Auth with email/password and Google OAuth
 - File storage: Supabase Storage with three public buckets
@@ -14,7 +21,6 @@ Include a section that describes the full system architecture:
 - Deployment: Vercel
 
 ## Database Schema
-List all tables with a one-line description of each:
 - users: user profiles, roles, voice prompts, generation limits, presence, privacy settings
 - posts: published knowledge posts with Markdown body, slug, status, deletion tracking
 - sources: citations and images linked to each post
@@ -50,7 +56,6 @@ List all tables with a one-line description of each:
 - Vercel for deployment
 
 ## Local Setup
-Step by step:
 1. Clone the repo and cd into the project
 2. Run npm install
 3. Copy .env.example to .env.local
@@ -63,8 +68,6 @@ Step by step:
 10. Run npm run dev and open http://localhost:3000
 
 ## Environment Variables
-Full table with every variable, what it does, and whether it is required or optional:
-
 | Variable | Required | What it does |
 | --- | --- | --- |
 | `NEXT_PUBLIC_SUPABASE_URL` | Required | Supabase project URL used by browser and server Supabase clients |
